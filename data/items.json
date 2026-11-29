@@ -1,0 +1,333 @@
+[
+ {
+  "id": "outfit_fillore",
+  "name": "Fustani i Fillimit",
+  "cat": "outfit",
+  "price": 0,
+  "desc": "Fustani i thjeshtë që Melissa qepi për ditëlindjen tënde.",
+  "color": "#5b9e6a",
+  "icon": "dress",
+  "unlocked": true
+ },
+ {
+  "id": "outfit_pyllit",
+  "name": "Fustani i Pyllit",
+  "cat": "outfit",
+  "price": 90,
+  "desc": "Gjethe të qepura me dorë. Era të përshëndet kur e vesh.",
+  "color": "#7a9a4a",
+  "icon": "dress"
+ },
+ {
+  "id": "outfit_fshatit",
+  "name": "Fustani i Fshatit",
+  "cat": "outfit",
+  "price": 120,
+  "desc": "Ngrohtësi e thjeshtë, si një mbrëmje pranë zjarrit.",
+  "color": "#c88a5a",
+  "icon": "dress"
+ },
+ {
+  "id": "outfit_aventurier",
+  "name": "Fustani i Aventurierës",
+  "cat": "outfit",
+  "price": 180,
+  "desc": "I fortë, i lehtë dhe me xhepa të fshehtë për gjëra të vogla.",
+  "color": "#5a7a9a",
+  "icon": "dress"
+ },
+ {
+  "id": "outfit_dimrit",
+  "name": "Fustani i Dimrit",
+  "cat": "outfit",
+  "price": 220,
+  "desc": "Lesh i butë dhe një kapuç që të mbron nga era e majave.",
+  "color": "#8a6a8a",
+  "icon": "dress"
+ },
+ {
+  "id": "outfit_shkretetire",
+  "name": "Fustani i Shkretëtirës",
+  "cat": "outfit",
+  "price": 240,
+  "desc": "Pëlhurë e lehtë që lëviz me rërën dhe nuk të djeg.",
+  "color": "#d8a45a",
+  "icon": "dress"
+ },
+ {
+  "id": "outfit_mbreteror",
+  "name": "Fustani Mbretëror",
+  "cat": "outfit",
+  "price": 360,
+  "desc": "Një kujtim i kohës kur pyjet kishin mbretëresha.",
+  "color": "#8a5a9a",
+  "icon": "dress"
+ },
+ {
+  "id": "outfit_magjik",
+  "name": "Fustani Magjik",
+  "cat": "outfit",
+  "price": 420,
+  "desc": "Yjet qëndisin vetë në pëlhurë kur bie nata.",
+  "color": "#4a6a9a",
+  "icon": "dress"
+ },
+ {
+  "id": "outfit_legjendar",
+  "name": "Fustani Legjendar",
+  "cat": "outfit",
+  "price": 600,
+  "desc": "Vetëm dikush që ka çliruar një zemër të errët mund ta mbajë.",
+  "color": "#d8c88a",
+  "icon": "dress"
+ },
+ {
+  "id": "hat_gjethe",
+  "name": "Kapela e Gjetheve",
+  "cat": "hat",
+  "price": 70,
+  "desc": "Një kapelë e thurur nga gjethet e pemës më të vjetër.",
+  "icon": "hat",
+  "style": "leafcap"
+ },
+ {
+  "id": "hat_shtrige",
+  "name": "Kapela e Shtrigës",
+  "cat": "hat",
+  "price": 140,
+  "desc": "E gjetur në një shtëpi të braktisur. Ende mban erë shiu.",
+  "icon": "hat",
+  "style": "witch"
+ },
+ {
+  "id": "hat_lule",
+  "name": "Kurora e Luleve",
+  "cat": "hat",
+  "price": 110,
+  "desc": "Lule që nuk vyshken. Fshatarët thonë se sjell fat.",
+  "icon": "hat",
+  "style": "flowercrown"
+ },
+ {
+  "id": "hat_dimri",
+  "name": "Kapuçi i Dimrit",
+  "cat": "hat",
+  "price": 160,
+  "desc": "I butë, i ngrohtë dhe gjithmonë pak i lagur nga bora.",
+  "icon": "hat",
+  "style": "winterhood"
+ },
+ {
+  "id": "hat_kurore",
+  "name": "Kurora e Lashtë",
+  "cat": "hat",
+  "price": 500,
+  "desc": "Kurora e kujdestarëve të pyllit. E rëndë me histori.",
+  "icon": "hat",
+  "style": "crown"
+ },
+ {
+  "id": "staff_fillestar",
+  "name": "Shkopi i Nënës",
+  "cat": "staff",
+  "price": 0,
+  "desc": "Shkopi i vjetër i nënës. Druri i tij ende ngroh.",
+  "icon": "staff",
+  "style": "starter",
+  "color": "#7fe6e6"
+ },
+ {
+  "id": "staff_hene",
+  "name": "Shkopi i Hënës",
+  "cat": "staff",
+  "price": 180,
+  "desc": "Orb i argjendtë që ndriçon edhe mendimet më të errëta.",
+  "icon": "staff",
+  "style": "moon",
+  "color": "#bfe9ff"
+ },
+ {
+  "id": "staff_yll",
+  "name": "Shkopi i Yllit",
+  "cat": "staff",
+  "price": 260,
+  "desc": "Çdo yll që kalon natën lë një shkëndijë në këtë shkop.",
+  "icon": "staff",
+  "style": "star",
+  "color": "#ffe08a"
+ },
+ {
+  "id": "staff_stuhi",
+  "name": "Shkopi i Stuhisë",
+  "cat": "staff",
+  "price": 380,
+  "desc": "Rrufeja e parë e dimrit u mbyll brenda kristalit të tij.",
+  "icon": "staff",
+  "style": "storm",
+  "color": "#9fd8ff"
+ },
+ {
+  "id": "hair_geshtenje",
+  "name": "Flokë Gështenjë",
+  "cat": "hair_color",
+  "price": 0,
+  "desc": "Ngjyra e flokëve me të cilën u rrite.",
+  "icon": "star",
+  "color": "#8a5433",
+  "unlocked": true
+ },
+ {
+  "id": "hair_ar",
+  "name": "Flokë Ari",
+  "cat": "hair_color",
+  "price": 60,
+  "desc": "Si drita e mëngjesit mbi grurin.",
+  "icon": "star",
+  "color": "#d8b05a"
+ },
+ {
+  "id": "hair_zeze",
+  "name": "Flokë të Zinj",
+  "cat": "hair_color",
+  "price": 60,
+  "desc": "E errët, por e butë si kadifeja.",
+  "icon": "star",
+  "color": "#3a2a30"
+ },
+ {
+  "id": "hair_bakri",
+  "name": "Flokë Bakri",
+  "cat": "hair_color",
+  "price": 80,
+  "desc": "Ngjyra e gjetheve në vjeshtë.",
+  "icon": "star",
+  "color": "#b56a3a"
+ },
+ {
+  "id": "hair_argjend",
+  "name": "Flokë Argjend",
+  "cat": "hair_color",
+  "price": 120,
+  "desc": "Drita e hënës në fije floku.",
+  "icon": "star",
+  "color": "#c8d0e0"
+ },
+ {
+  "id": "hair_bob",
+  "name": "Prerje Bob",
+  "cat": "hair_style",
+  "price": 0,
+  "desc": "E shkurtër, praktike, gjithmonë gati për udhëtim.",
+  "icon": "star",
+  "style": "bob",
+  "unlocked": true
+ },
+ {
+  "id": "hair_long",
+  "name": "Flokë të Gjatë",
+  "cat": "hair_style",
+  "price": 90,
+  "desc": "I gjatë si i Melissa-s. Të kujton atë.",
+  "icon": "star",
+  "style": "long"
+ },
+ {
+  "id": "hair_ponytail",
+  "name": "Bisht Kali",
+  "cat": "hair_style",
+  "price": 80,
+  "desc": "Lidhur fort, që era të mos të pengojë.",
+  "icon": "star",
+  "style": "ponytail"
+ },
+ {
+  "id": "hair_buns",
+  "name": "Dy Topuza",
+  "cat": "hair_style",
+  "price": 100,
+  "desc": "E lezetshme dhe e rregullt, edhe pas një beteje.",
+  "icon": "star",
+  "style": "buns"
+ },
+ {
+  "id": "hair_braid",
+  "name": "Gërshet",
+  "cat": "hair_style",
+  "price": 110,
+  "desc": "I thurur natën nga Melissa, kur të dyja ishin të vogla.",
+  "icon": "star",
+  "style": "braid"
+ },
+ {
+  "id": "potion_small",
+  "name": "Ilaç i Vogël",
+  "cat": "consumable",
+  "price": 30,
+  "desc": "Kthen dy zemra. Shija: mente e hidhur.",
+  "icon": "potion_red",
+  "heal": 2
+ },
+ {
+  "id": "potion_big",
+  "name": "Ilaç i Madh",
+  "cat": "consumable",
+  "price": 70,
+  "desc": "Kthen të gjitha zemrat. Melissa e bënte me mjaltë.",
+  "icon": "potion_red",
+  "heal": 99
+ },
+ {
+  "id": "potion_magic",
+  "name": "Eliksir Magjie",
+  "cat": "consumable",
+  "price": 35,
+  "desc": "Mbush magjinë menjëherë. Shija si yje të shkrirë.",
+  "icon": "potion_blue",
+  "magic": 99
+ },
+ {
+  "id": "up_heart",
+  "name": "Zemër Shtesë",
+  "cat": "upgrade",
+  "price": 300,
+  "desc": "Një zemër më shumë në maksimumin tënd. (Maksimumi: 8)",
+  "icon": "heart",
+  "upgrade": "heart"
+ },
+ {
+  "id": "up_magic",
+  "name": "Magji më e Fortë",
+  "cat": "upgrade",
+  "price": 260,
+  "desc": "Magjia e yjeve dhe e rrufesë bëjnë më shumë dëm.",
+  "icon": "star",
+  "upgrade": "magic"
+ },
+ {
+  "id": "up_focus",
+  "name": "Fokus i Qartë",
+  "cat": "upgrade",
+  "price": 220,
+  "desc": "Zvogëlon kohën e pritjes mes magjive.",
+  "icon": "bolt",
+  "upgrade": "focus"
+ },
+ {
+  "id": "up_magnet",
+  "name": "Hajmali e Monedhave",
+  "cat": "upgrade",
+  "price": 160,
+  "desc": "Tërheq monedhat nga më larg.",
+  "icon": "coin",
+  "upgrade": "magnet"
+ },
+ {
+  "id": "up_armor",
+  "name": "Mantel i Qëndrueshëm",
+  "cat": "upgrade",
+  "price": 340,
+  "desc": "Zvogëlon dëmin e parë në çdo goditje.",
+  "icon": "dress",
+  "upgrade": "armor"
+ }
+]

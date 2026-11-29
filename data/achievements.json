@@ -1,0 +1,107 @@
+[
+ {
+  "id": "hapi_pare",
+  "name": "Hapi i Parë",
+  "desc": "Përfundo nivelin e parë.",
+  "goal": 1,
+  "icon": "star"
+ },
+ {
+  "id": "mbledhesja",
+  "name": "Mbledhësja",
+  "desc": "Mblidh 500 monedha gjithsej.",
+  "goal": 500,
+  "icon": "coin"
+ },
+ {
+  "id": "gjurmuesja",
+  "name": "Gjurmuesja",
+  "desc": "Zbulo 10 dhoma sekrete.",
+  "goal": 10,
+  "icon": "quest"
+ },
+ {
+  "id": "mikesha_kafsheve",
+  "name": "Mikja e Kafshëve",
+  "desc": "Ndërvepro me 20 kafshë.",
+  "goal": 20,
+  "icon": "star"
+ },
+ {
+  "id": "zemergjere",
+  "name": "Zemërgjerë",
+  "desc": "Përfundo 5 misione anësore.",
+  "goal": 5,
+  "icon": "quest"
+ },
+ {
+  "id": "magjistarja",
+  "name": "Magjistarja",
+  "desc": "Mposht 100 armiq me magji.",
+  "goal": 100,
+  "icon": "bolt"
+ },
+ {
+  "id": "epandalshmja",
+  "name": "E Pandalshmja",
+  "desc": "Përfundo një nivel pa marrë dëm.",
+  "goal": 1,
+  "icon": "heart"
+ },
+ {
+  "id": "koleksionistja",
+  "name": "Koleksionistja",
+  "desc": "Gjej 15 simbole të lashta.",
+  "goal": 15,
+  "icon": "symbol"
+ },
+ {
+  "id": "motrat_bashke",
+  "name": "Motrat Bashkë",
+  "desc": "Përfundo historinë.",
+  "goal": 1,
+  "icon": "heart"
+ },
+ {
+  "id": "shpetimtarja",
+  "name": "Shpëtimtarja",
+  "desc": "Mposht Kuçedrën.",
+  "goal": 1,
+  "icon": "trophy"
+ },
+ {
+  "id": "dritedrites",
+  "name": "Dritë në Errësirë",
+  "desc": "Mblidh 30 kristale magjike.",
+  "goal": 30,
+  "icon": "crystal"
+ },
+ {
+  "id": "lexuesja",
+  "name": "Lexuesja",
+  "desc": "Gjej 10 faqe të diturit.",
+  "goal": 10,
+  "icon": "page"
+ },
+ {
+  "id": "kujtimtarja",
+  "name": "Kujtimtarja",
+  "desc": "Zbulo 8 fragmente kujtimesh.",
+  "goal": 8,
+  "icon": "memory"
+ },
+ {
+  "id": "mjeshtrja",
+  "name": "Mjeshtrja e Kërcimit",
+  "desc": "Mposht 25 armiq duke kërcyer mbi ta.",
+  "goal": 25,
+  "icon": "star"
+ },
+ {
+  "id": "perfektja",
+  "name": "Perfektja",
+  "desc": "Përfundo 10 nivele pa marrë dëm.",
+  "goal": 10,
+  "icon": "trophy"
+ }
+]

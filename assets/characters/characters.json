@@ -1,0 +1,98 @@
+{
+ "frame_w": 24,
+ "frame_h": 32,
+ "cols": 8,
+ "animations": [
+  {
+   "name": "idle",
+   "start": 0,
+   "count": 4,
+   "fps": 6,
+   "loop": true
+  },
+  {
+   "name": "walk",
+   "start": 4,
+   "count": 6,
+   "fps": 11,
+   "loop": true
+  },
+  {
+   "name": "run",
+   "start": 10,
+   "count": 6,
+   "fps": 15,
+   "loop": true
+  },
+  {
+   "name": "jump",
+   "start": 16,
+   "count": 1,
+   "fps": 1,
+   "loop": false
+  },
+  {
+   "name": "fall",
+   "start": 17,
+   "count": 1,
+   "fps": 1,
+   "loop": false
+  },
+  {
+   "name": "land",
+   "start": 18,
+   "count": 2,
+   "fps": 12,
+   "loop": false
+  },
+  {
+   "name": "cast",
+   "start": 20,
+   "count": 3,
+   "fps": 12,
+   "loop": false
+  },
+  {
+   "name": "hurt",
+   "start": 23,
+   "count": 1,
+   "fps": 1,
+   "loop": false
+  },
+  {
+   "name": "death",
+   "start": 24,
+   "count": 4,
+   "fps": 8,
+   "loop": false
+  },
+  {
+   "name": "celebrate",
+   "start": 28,
+   "count": 4,
+   "fps": 8,
+   "loop": true
+  },
+  {
+   "name": "interact",
+   "start": 32,
+   "count": 2,
+   "fps": 8,
+   "loop": false
+  },
+  {
+   "name": "swim",
+   "start": 34,
+   "count": 3,
+   "fps": 8,
+   "loop": true
+  },
+  {
+   "name": "climb",
+   "start": 37,
+   "count": 3,
+   "fps": 8,
+   "loop": true
+  }
+ ]
+}

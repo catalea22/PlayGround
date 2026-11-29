@@ -1,0 +1,299 @@
+{
+ "gardiani_fushave": {
+  "id": "gardiani_fushave",
+  "frame_w": 48,
+  "frame_h": 56,
+  "frames": 8,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "attack": [
+    2,
+    2,
+    7
+   ],
+   "cast": [
+    4,
+    2,
+    7
+   ],
+   "hurt": [
+    6,
+    1,
+    8
+   ],
+   "rage": [
+    7,
+    1,
+    6
+   ]
+  }
+ },
+ "zonja_hijeve": {
+  "id": "zonja_hijeve",
+  "frame_w": 48,
+  "frame_h": 56,
+  "frames": 8,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "attack": [
+    2,
+    2,
+    7
+   ],
+   "cast": [
+    4,
+    2,
+    7
+   ],
+   "hurt": [
+    6,
+    1,
+    8
+   ],
+   "rage": [
+    7,
+    1,
+    6
+   ]
+  }
+ },
+ "perbindeshi_kenetes": {
+  "id": "perbindeshi_kenetes",
+  "frame_w": 56,
+  "frame_h": 48,
+  "frames": 8,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "attack": [
+    2,
+    2,
+    7
+   ],
+   "cast": [
+    4,
+    2,
+    7
+   ],
+   "hurt": [
+    6,
+    1,
+    8
+   ],
+   "rage": [
+    7,
+    1,
+    6
+   ]
+  }
+ },
+ "golemi_kristalor": {
+  "id": "golemi_kristalor",
+  "frame_w": 56,
+  "frame_h": 56,
+  "frames": 8,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "attack": [
+    2,
+    2,
+    7
+   ],
+   "cast": [
+    4,
+    2,
+    7
+   ],
+   "hurt": [
+    6,
+    1,
+    8
+   ],
+   "rage": [
+    7,
+    1,
+    6
+   ]
+  }
+ },
+ "dragoi_akullit": {
+  "id": "dragoi_akullit",
+  "frame_w": 64,
+  "frame_h": 48,
+  "frames": 8,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "attack": [
+    2,
+    2,
+    7
+   ],
+   "cast": [
+    4,
+    2,
+    7
+   ],
+   "hurt": [
+    6,
+    1,
+    8
+   ],
+   "rage": [
+    7,
+    1,
+    6
+   ]
+  }
+ },
+ "kujdestari_lashtë": {
+  "id": "kujdestari_lashtë",
+  "frame_w": 56,
+  "frame_h": 60,
+  "frames": 8,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "attack": [
+    2,
+    2,
+    7
+   ],
+   "cast": [
+    4,
+    2,
+    7
+   ],
+   "hurt": [
+    6,
+    1,
+    8
+   ],
+   "rage": [
+    7,
+    1,
+    6
+   ]
+  }
+ },
+ "mbreti_hirit": {
+  "id": "mbreti_hirit",
+  "frame_w": 48,
+  "frame_h": 56,
+  "frames": 8,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "attack": [
+    2,
+    2,
+    7
+   ],
+   "cast": [
+    4,
+    2,
+    7
+   ],
+   "hurt": [
+    6,
+    1,
+    8
+   ],
+   "rage": [
+    7,
+    1,
+    6
+   ]
+  }
+ },
+ "gjiganti_stuhise": {
+  "id": "gjiganti_stuhise",
+  "frame_w": 64,
+  "frame_h": 64,
+  "frames": 8,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "attack": [
+    2,
+    2,
+    7
+   ],
+   "cast": [
+    4,
+    2,
+    7
+   ],
+   "hurt": [
+    6,
+    1,
+    8
+   ],
+   "rage": [
+    7,
+    1,
+    6
+   ]
+  }
+ },
+ "kucedra": {
+  "id": "kucedra",
+  "frame_w": 96,
+  "frame_h": 72,
+  "frames": 8,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "attack": [
+    2,
+    2,
+    7
+   ],
+   "cast": [
+    4,
+    2,
+    7
+   ],
+   "hurt": [
+    6,
+    1,
+    8
+   ],
+   "rage": [
+    7,
+    1,
+    6
+   ]
+  }
+ }
+}

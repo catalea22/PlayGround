@@ -1,0 +1,1346 @@
+{
+ "kerpudha": {
+  "id": "kerpudha",
+  "world": "forest",
+  "name": "Kërpudha Helmuese",
+  "plan": "mushroom",
+  "behavior": "shooter",
+  "hp": 3,
+  "speed": 22,
+  "damage": 1,
+  "extra": {
+   "proj": "spore"
+  },
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "lakuriqi": {
+  "id": "lakuriqi",
+  "world": "forest",
+  "name": "Lakuriqi i Natës",
+  "plan": "bat",
+  "behavior": "flyer",
+  "hp": 2,
+  "speed": 46,
+  "damage": 1,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "merimanga": {
+  "id": "merimanga",
+  "world": "forest",
+  "name": "Merimanga e Pyllit",
+  "plan": "spider",
+  "behavior": "ambusher",
+  "hp": 3,
+  "speed": 30,
+  "damage": 1,
+  "extra": {
+   "proj": "web"
+  },
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "ujku": {
+  "id": "ujku",
+  "world": "forest",
+  "name": "Ujku i Hijeve",
+  "plan": "wolf",
+  "behavior": "charger",
+  "hp": 4,
+  "speed": 62,
+  "damage": 1,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "goblini": {
+  "id": "goblini",
+  "world": "forest",
+  "name": "Goblini i Pyllit",
+  "plan": "humanoid",
+  "behavior": "shooter",
+  "hp": 4,
+  "speed": 34,
+  "damage": 1,
+  "extra": {
+   "proj": "rock"
+  },
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "bleta": {
+  "id": "bleta",
+  "world": "meadow",
+  "name": "Bleta Luftëtare",
+  "plan": "bee",
+  "behavior": "flyer",
+  "hp": 2,
+  "speed": 58,
+  "damage": 1,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "brumbulli": {
+  "id": "brumbulli",
+  "world": "meadow",
+  "name": "Brumbulli i Blinduar",
+  "plan": "beetle",
+  "behavior": "armored",
+  "hp": 6,
+  "speed": 24,
+  "damage": 2,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "bima": {
+  "id": "bima",
+  "world": "meadow",
+  "name": "Bima Kërcyese",
+  "plan": "plant",
+  "behavior": "jumper",
+  "hp": 4,
+  "speed": 26,
+  "damage": 1,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "golemi_barit": {
+  "id": "golemi_barit",
+  "world": "meadow",
+  "name": "Golemi i Barit",
+  "plan": "golem",
+  "behavior": "walker",
+  "hp": 9,
+  "speed": 18,
+  "damage": 2,
+  "extra": {
+   "heavy": true
+  },
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "fantazma": {
+  "id": "fantazma",
+  "world": "moon",
+  "name": "Fantazma e Argjendtë",
+  "plan": "ghost",
+  "behavior": "ghost",
+  "hp": 4,
+  "speed": 30,
+  "damage": 1,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "hija": {
+  "id": "hija",
+  "world": "moon",
+  "name": "Hija Endacake",
+  "plan": "shade",
+  "behavior": "teleporter",
+  "hp": 4,
+  "speed": 40,
+  "damage": 1,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "korbi": {
+  "id": "korbi",
+  "world": "moon",
+  "name": "Korbi Magjik",
+  "plan": "crow",
+  "behavior": "flyer",
+  "hp": 3,
+  "speed": 64,
+  "damage": 1,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "kukulla": {
+  "id": "kukulla",
+  "world": "moon",
+  "name": "Kukulla e Mallkuar",
+  "plan": "doll",
+  "behavior": "summoner",
+  "hp": 5,
+  "speed": 18,
+  "damage": 1,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "bretkosa": {
+  "id": "bretkosa",
+  "world": "swamp",
+  "name": "Bretkosa Helmuese",
+  "plan": "frog",
+  "behavior": "shooter",
+  "hp": 4,
+  "speed": 30,
+  "damage": 1,
+  "extra": {
+   "proj": "poison"
+  },
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "gjarpri": {
+  "id": "gjarpri",
+  "world": "swamp",
+  "name": "Gjarpri i Kënetës",
+  "plan": "snake",
+  "behavior": "ambusher",
+  "hp": 4,
+  "speed": 40,
+  "damage": 1,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "bima_kapese": {
+  "id": "bima_kapese",
+  "world": "swamp",
+  "name": "Bima Kapëse",
+  "plan": "plant",
+  "behavior": "static",
+  "hp": 6,
+  "speed": 0,
+  "damage": 2,
+  "extra": {
+   "trap": true
+  },
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "balta": {
+  "id": "balta",
+  "world": "swamp",
+  "name": "Krijesa e Baltës",
+  "plan": "slime",
+  "behavior": "splitter",
+  "hp": 4,
+  "speed": 22,
+  "damage": 1,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "golem_kristal": {
+  "id": "golem_kristal",
+  "world": "crystal",
+  "name": "Golemi i Kristaltë",
+  "plan": "golem",
+  "behavior": "armored",
+  "hp": 8,
+  "speed": 20,
+  "damage": 2,
+  "extra": {
+   "crystal": true
+  },
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "lakuriqi_kristal": {
+  "id": "lakuriqi_kristal",
+  "world": "crystal",
+  "name": "Lakuriqi Kristalor",
+  "plan": "bat",
+  "behavior": "flyer",
+  "hp": 3,
+  "speed": 54,
+  "damage": 1,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "merimanga_minerale": {
+  "id": "merimanga_minerale",
+  "world": "crystal",
+  "name": "Merimanga Minerale",
+  "plan": "spider",
+  "behavior": "shooter",
+  "hp": 4,
+  "speed": 26,
+  "damage": 1,
+  "extra": {
+   "proj": "crystal"
+  },
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "fantazma_shpelle": {
+  "id": "fantazma_shpelle",
+  "world": "crystal",
+  "name": "Fantazma e Shpellës",
+  "plan": "ghost",
+  "behavior": "ghost",
+  "hp": 5,
+  "speed": 28,
+  "damage": 1,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "ujku_akullit": {
+  "id": "ujku_akullit",
+  "world": "snow",
+  "name": "Ujku i Akullit",
+  "plan": "wolf",
+  "behavior": "charger",
+  "hp": 5,
+  "speed": 68,
+  "damage": 1,
+  "extra": {
+   "ice": true
+  },
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "golemi_bore": {
+  "id": "golemi_bore",
+  "world": "snow",
+  "name": "Golemi i Borës",
+  "plan": "golem",
+  "behavior": "shooter",
+  "hp": 9,
+  "speed": 16,
+  "damage": 2,
+  "extra": {
+   "snow": true,
+   "proj": "snow"
+  },
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "zogu_stuhise": {
+  "id": "zogu_stuhise",
+  "world": "snow",
+  "name": "Zogu i Stuhisë",
+  "plan": "bird",
+  "behavior": "flyer",
+  "hp": 4,
+  "speed": 70,
+  "damage": 1,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "magjistari_ngrire": {
+  "id": "magjistari_ngrire",
+  "world": "snow",
+  "name": "Magjistari i Ngrirë",
+  "plan": "mage",
+  "behavior": "shooter",
+  "hp": 5,
+  "speed": 24,
+  "damage": 1,
+  "extra": {
+   "proj": "ice"
+  },
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "rrenja": {
+  "id": "rrenja",
+  "world": "ancient",
+  "name": "Rrënja Gllabëruese",
+  "plan": "root",
+  "behavior": "ambusher",
+  "hp": 6,
+  "speed": 0,
+  "damage": 2,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "shpirti": {
+  "id": "shpirti",
+  "world": "ancient",
+  "name": "Shpirti i Pemës",
+  "plan": "ghost",
+  "behavior": "summoner",
+  "hp": 6,
+  "speed": 26,
+  "damage": 1,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "gjarpri_gjelber": {
+  "id": "gjarpri_gjelber",
+  "world": "ancient",
+  "name": "Gjarpri i Gjelbër",
+  "plan": "snake",
+  "behavior": "ambusher",
+  "hp": 5,
+  "speed": 44,
+  "damage": 1,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "gardiani_lashtë": {
+  "id": "gardiani_lashtë",
+  "world": "ancient",
+  "name": "Gardiani i Lashtë",
+  "plan": "guardian",
+  "behavior": "armored",
+  "hp": 12,
+  "speed": 20,
+  "damage": 2,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "akrepi": {
+  "id": "akrepi",
+  "world": "desert",
+  "name": "Akrepi i Hirit",
+  "plan": "scorpion",
+  "behavior": "charger",
+  "hp": 5,
+  "speed": 40,
+  "damage": 1,
+  "extra": {
+   "poison": true
+  },
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "gjarpri_rere": {
+  "id": "gjarpri_rere",
+  "world": "desert",
+  "name": "Gjarpri i Rërës",
+  "plan": "snake",
+  "behavior": "ambusher",
+  "hp": 5,
+  "speed": 46,
+  "damage": 1,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "mumja": {
+  "id": "mumja",
+  "world": "desert",
+  "name": "Mumja e Lashtë",
+  "plan": "humanoid",
+  "behavior": "shooter",
+  "hp": 6,
+  "speed": 22,
+  "damage": 1,
+  "extra": {
+   "bandage": true,
+   "proj": "curse"
+  },
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "golemi_rere": {
+  "id": "golemi_rere",
+  "world": "desert",
+  "name": "Golemi i Rërës",
+  "plan": "golem",
+  "behavior": "walker",
+  "hp": 10,
+  "speed": 18,
+  "damage": 2,
+  "extra": {
+   "sand": true,
+   "heavy": true
+  },
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "elementali": {
+  "id": "elementali",
+  "world": "storm",
+  "name": "Elementali i Rrufesë",
+  "plan": "elemental",
+  "behavior": "teleporter",
+  "hp": 6,
+  "speed": 50,
+  "damage": 1,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "harpia": {
+  "id": "harpia",
+  "world": "storm",
+  "name": "Harpia e Stuhisë",
+  "plan": "bird",
+  "behavior": "flyer",
+  "hp": 5,
+  "speed": 74,
+  "damage": 1,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "golemi_eres": {
+  "id": "golemi_eres",
+  "world": "storm",
+  "name": "Golemi i Erës",
+  "plan": "golem",
+  "behavior": "walker",
+  "hp": 11,
+  "speed": 16,
+  "damage": 2,
+  "extra": {
+   "heavy": true
+  },
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "hija_stuhise": {
+  "id": "hija_stuhise",
+  "world": "storm",
+  "name": "Hija e Stuhisë",
+  "plan": "shade",
+  "behavior": "teleporter",
+  "hp": 6,
+  "speed": 46,
+  "damage": 1,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "kaloresi": {
+  "id": "kaloresi",
+  "world": "castle",
+  "name": "Kalorësi i Errësirës",
+  "plan": "humanoid",
+  "behavior": "charger",
+  "hp": 8,
+  "speed": 40,
+  "damage": 2,
+  "extra": {
+   "helmet": true,
+   "sword": true
+  },
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "magjistari": {
+  "id": "magjistari",
+  "world": "castle",
+  "name": "Magjistari i Kuçedrës",
+  "plan": "mage",
+  "behavior": "shooter",
+  "hp": 7,
+  "speed": 22,
+  "damage": 1,
+  "extra": {
+   "proj": "shadow"
+  },
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "gargojla": {
+  "id": "gargojla",
+  "world": "castle",
+  "name": "Gargojla",
+  "plan": "gargoyle",
+  "behavior": "flyer",
+  "hp": 7,
+  "speed": 42,
+  "damage": 2,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "gjuetari": {
+  "id": "gjuetari",
+  "world": "castle",
+  "name": "Gjuetari i Shpirtrave",
+  "plan": "humanoid",
+  "behavior": "shooter",
+  "hp": 8,
+  "speed": 30,
+  "damage": 2,
+  "extra": {
+   "hood": true,
+   "bow": true,
+   "proj": "arrow"
+  },
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ },
+ "gardiani_fronit": {
+  "id": "gardiani_fronit",
+  "world": "castle",
+  "name": "Gardiani i Fronit",
+  "plan": "guardian",
+  "behavior": "armored",
+  "hp": 16,
+  "speed": 18,
+  "damage": 3,
+  "extra": {},
+  "frames": 6,
+  "frame_w": 32,
+  "frame_h": 32,
+  "anims": {
+   "idle": [
+    0,
+    2,
+    5
+   ],
+   "move": [
+    2,
+    2,
+    9
+   ],
+   "attack": [
+    4,
+    2,
+    8
+   ]
+  }
+ }
+}

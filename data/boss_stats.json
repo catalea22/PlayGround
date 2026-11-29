@@ -1,0 +1,104 @@
+{
+ "gardiani_fushave": {
+  "hp": 26,
+  "speed": 38,
+  "damage": 1,
+  "kind": "guardian",
+  "scale": 1.5,
+  "phase_hp": [
+   26
+  ],
+  "arena": 34
+ },
+ "zonja_hijeve": {
+  "hp": 32,
+  "speed": 46,
+  "damage": 1,
+  "kind": "shadow",
+  "scale": 1.5,
+  "phase_hp": [
+   32
+  ],
+  "arena": 34
+ },
+ "perbindeshi_kenetes": {
+  "hp": 38,
+  "speed": 34,
+  "damage": 1,
+  "kind": "swamp",
+  "scale": 1.5,
+  "phase_hp": [
+   38
+  ],
+  "arena": 36
+ },
+ "golemi_kristalor": {
+  "hp": 44,
+  "speed": 26,
+  "damage": 2,
+  "kind": "golem",
+  "scale": 1.45,
+  "phase_hp": [
+   44
+  ],
+  "arena": 36
+ },
+ "dragoi_akullit": {
+  "hp": 50,
+  "speed": 42,
+  "damage": 1,
+  "kind": "dragon",
+  "scale": 1.45,
+  "phase_hp": [
+   50
+  ],
+  "arena": 38
+ },
+ "kujdestari_lashtë": {
+  "hp": 58,
+  "speed": 34,
+  "damage": 2,
+  "kind": "guardian",
+  "scale": 1.5,
+  "phase_hp": [
+   58
+  ],
+  "arena": 38
+ },
+ "mbreti_hirit": {
+  "hp": 64,
+  "speed": 42,
+  "damage": 2,
+  "kind": "sand",
+  "scale": 1.5,
+  "phase_hp": [
+   64
+  ],
+  "arena": 40
+ },
+ "gjiganti_stuhise": {
+  "hp": 72,
+  "speed": 38,
+  "damage": 2,
+  "kind": "storm",
+  "scale": 1.4,
+  "phase_hp": [
+   72
+  ],
+  "arena": 40
+ },
+ "kucedra": {
+  "hp": 160,
+  "speed": 48,
+  "damage": 2,
+  "kind": "kucedra",
+  "scale": 1.25,
+  "phase_hp": [
+   40,
+   40,
+   40,
+   40
+  ],
+  "arena": 44
+ }
+}

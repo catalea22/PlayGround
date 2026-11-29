@@ -1,0 +1,50 @@
+{
+ "tregetari": {
+  "name": "Tregtari i Rrugës",
+  "items": [
+   "potion_small",
+   "potion_magic",
+   "outfit_pyllit",
+   "hat_lule",
+   "hair_ponytail"
+  ]
+ },
+ "hënori": {
+  "name": "Hënori i Qetë",
+  "items": [
+   "potion_small",
+   "potion_big",
+   "staff_hene",
+   "hair_long",
+   "hair_ar"
+  ]
+ },
+ "pylltari": {
+  "name": "Pylltari i Lashtë",
+  "items": [
+   "up_heart",
+   "up_focus",
+   "hat_dimri",
+   "outfit_dimrit"
+  ]
+ },
+ "rëra": {
+  "name": "Tregtari i Rërës",
+  "items": [
+   "up_magic",
+   "up_magnet",
+   "outfit_shkretetire",
+   "hair_bakri"
+  ]
+ },
+ "hija": {
+  "name": "Tregtari i Hijes",
+  "items": [
+   "up_armor",
+   "potion_big",
+   "outfit_mbreteror",
+   "hat_kurore",
+   "staff_stuhi"
+  ]
+ }
+}

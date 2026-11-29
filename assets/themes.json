@@ -1,0 +1,252 @@
+{
+ "forest": {
+  "name": "forest",
+  "palette": {
+   "sky": [
+    "#1f3f4a",
+    "#6f9270"
+   ],
+   "far": "#3b5c49",
+   "mid": "#2b4638",
+   "near": "#1b2f29",
+   "ground": "#5a4c3c",
+   "ground_d": "#3f352a",
+   "top": "#7fa05a",
+   "top_d": "#5d7c42",
+   "accent": "#efc86a",
+   "water": "#3f7d86",
+   "lava": "#d9663f",
+   "ice": "#bfe6e0",
+   "wall": "#3a3a33",
+   "celestial": "sun",
+   "celestial_col": "#ffe6a8",
+   "tree": "pine",
+   "mood": "calm"
+  }
+ },
+ "meadow": {
+  "name": "meadow",
+  "palette": {
+   "sky": [
+    "#3f86b8",
+    "#bde0c4"
+   ],
+   "far": "#5f9b6b",
+   "mid": "#477f55",
+   "near": "#2f5f41",
+   "ground": "#6b5537",
+   "ground_d": "#4c3d28",
+   "top": "#8fc25b",
+   "top_d": "#6aa143",
+   "accent": "#ffd76a",
+   "water": "#4f9fbf",
+   "lava": "#e07a3a",
+   "ice": "#d8f4ea",
+   "wall": "#6a5a44",
+   "celestial": "sun",
+   "celestial_col": "#fff2bd",
+   "tree": "oak",
+   "mood": "bright"
+  }
+ },
+ "moon": {
+  "name": "moon",
+  "palette": {
+   "sky": [
+    "#141a3a",
+    "#3a4b78"
+   ],
+   "far": "#2c3659",
+   "mid": "#232a49",
+   "near": "#161b33",
+   "ground": "#3f3d57",
+   "ground_d": "#2b293d",
+   "top": "#7f86b8",
+   "top_d": "#5d6490",
+   "accent": "#bfe9ff",
+   "water": "#2f5f8f",
+   "lava": "#a5527f",
+   "ice": "#cfe0ff",
+   "wall": "#2a2940",
+   "celestial": "moon",
+   "celestial_col": "#e9f1ff",
+   "tree": "silver",
+   "mood": "mystic"
+  }
+ },
+ "swamp": {
+  "name": "swamp",
+  "palette": {
+   "sky": [
+    "#2b3b2f",
+    "#7d8a58"
+   ],
+   "far": "#3c4d35",
+   "mid": "#2e3c2a",
+   "near": "#1d271d",
+   "ground": "#4a4630",
+   "ground_d": "#332f21",
+   "top": "#6c7d3f",
+   "top_d": "#4d5c2c",
+   "accent": "#c9d86a",
+   "water": "#41583a",
+   "lava": "#8f5a2f",
+   "ice": "#a9c9a0",
+   "wall": "#343a2b",
+   "celestial": "none",
+   "celestial_col": "#d8e6a0",
+   "tree": "dead",
+   "mood": "eerie"
+  }
+ },
+ "crystal": {
+  "name": "crystal",
+  "palette": {
+   "sky": [
+    "#131a3d",
+    "#2f3c72"
+   ],
+   "far": "#273264",
+   "mid": "#1d264e",
+   "near": "#121733",
+   "ground": "#3a3f63",
+   "ground_d": "#262a45",
+   "top": "#6f7fc0",
+   "top_d": "#4c5a96",
+   "accent": "#7ff0ff",
+   "water": "#2f6f9f",
+   "lava": "#b0528f",
+   "ice": "#bfefff",
+   "wall": "#242a4a",
+   "celestial": "none",
+   "celestial_col": "#9ff4ff",
+   "tree": "crystal",
+   "mood": "magical"
+  }
+ },
+ "snow": {
+  "name": "snow",
+  "palette": {
+   "sky": [
+    "#5f86a8",
+    "#d9eef4"
+   ],
+   "far": "#8aa8bd",
+   "mid": "#6d8ba3",
+   "near": "#4d6880",
+   "ground": "#8fa2b5",
+   "ground_d": "#67798c",
+   "top": "#eef8ff",
+   "top_d": "#c2d8e6",
+   "accent": "#a8e8ff",
+   "water": "#5b9fbf",
+   "lava": "#d97a5a",
+   "ice": "#dff8ff",
+   "wall": "#6c7f92",
+   "celestial": "sun",
+   "celestial_col": "#fff6d8",
+   "tree": "snowpine",
+   "mood": "cold"
+  }
+ },
+ "ancient": {
+  "name": "ancient",
+  "palette": {
+   "sky": [
+    "#1d3a2c",
+    "#7d9a5a"
+   ],
+   "far": "#33563f",
+   "mid": "#254434",
+   "near": "#16291f",
+   "ground": "#4c4732",
+   "ground_d": "#353122",
+   "top": "#6f8f45",
+   "top_d": "#4f6c30",
+   "accent": "#e8d06a",
+   "water": "#3f7a6a",
+   "lava": "#c46a3a",
+   "ice": "#bfe0c0",
+   "wall": "#333d2b",
+   "celestial": "rays",
+   "celestial_col": "#ffe9a8",
+   "tree": "giant",
+   "mood": "mystic"
+  }
+ },
+ "desert": {
+  "name": "desert",
+  "palette": {
+   "sky": [
+    "#b06a4f",
+    "#f2c98a"
+   ],
+   "far": "#b98358",
+   "mid": "#9c6a48",
+   "near": "#7a4e34",
+   "ground": "#b98a56",
+   "ground_d": "#8c633a",
+   "top": "#e0b878",
+   "top_d": "#b98d55",
+   "accent": "#ffe08a",
+   "water": "#4f9f9f",
+   "lava": "#e0703a",
+   "ice": "#e8e0c8",
+   "wall": "#8a6a4a",
+   "celestial": "sun",
+   "celestial_col": "#fff0b8",
+   "tree": "palm",
+   "mood": "hot"
+  }
+ },
+ "storm": {
+  "name": "storm",
+  "palette": {
+   "sky": [
+    "#1c2438",
+    "#4c5a72"
+   ],
+   "far": "#303a52",
+   "mid": "#242c42",
+   "near": "#151a29",
+   "ground": "#3f4658",
+   "ground_d": "#2a3040",
+   "top": "#6a7794",
+   "top_d": "#4c5872",
+   "accent": "#9fd8ff",
+   "water": "#2f5f7f",
+   "lava": "#c05a4f",
+   "ice": "#b8d8e8",
+   "wall": "#282f42",
+   "celestial": "storm",
+   "celestial_col": "#cfe6ff",
+   "tree": "dead",
+   "mood": "stormy"
+  }
+ },
+ "castle": {
+  "name": "castle",
+  "palette": {
+   "sky": [
+    "#1a1120",
+    "#4a2230"
+   ],
+   "far": "#2b1a28",
+   "mid": "#20131e",
+   "near": "#120a14",
+   "ground": "#3a2f3a",
+   "ground_d": "#241d26",
+   "top": "#6a5568",
+   "top_d": "#4a3a4c",
+   "accent": "#ff8a6a",
+   "water": "#3a3f5f",
+   "lava": "#e05a3a",
+   "ice": "#c0b8d8",
+   "wall": "#2c2230",
+   "celestial": "moon",
+   "celestial_col": "#ff9a7a",
+   "tree": "none",
+   "mood": "dark"
+  }
+ }
+}

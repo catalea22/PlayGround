@@ -1,0 +1,82 @@
+[
+ {
+  "id": 1,
+  "name": "PYJET E SHTËPISË",
+  "theme": "forest",
+  "music": "forest",
+  "desc": "Pylli i qetë ku Elara dhe Melissa u rritën. Çdo gjurmë të kujton se dikush të pret.",
+  "color": "#7fa05a"
+ },
+ {
+  "id": 2,
+  "name": "LIVADHET E DRITËS",
+  "theme": "meadow",
+  "music": "meadow",
+  "desc": "Fusha të arta dhe fshatra të vogla, ku shpresa ende mbin mes barit.",
+  "color": "#ffd76a"
+ },
+ {
+  "id": 3,
+  "name": "FSHATI I HËNËS",
+  "theme": "moon",
+  "music": "moon",
+  "desc": "Një fshat nën hënë të përhershme, ku hijet tregojnë atë që syri nuk sheh.",
+  "color": "#bfe9ff"
+ },
+ {
+  "id": 4,
+  "name": "KËNETAT E MJEGULLËS",
+  "theme": "swamp",
+  "music": "swamp",
+  "desc": "Ujëra të errët, rrënjë që marrin frymë dhe një e vërtetë e varrosur prej kohësh.",
+  "color": "#c9d86a"
+ },
+ {
+  "id": 5,
+  "name": "SHPELLAT E KRISTALTA",
+  "theme": "crystal",
+  "music": "crystal",
+  "desc": "Dritë e lashtë në thellësi. Kristalet kujtojnë gjithçka që prekin.",
+  "color": "#7fe8ff"
+ },
+ {
+  "id": 6,
+  "name": "MAJAT E AKULLTA",
+  "theme": "snow",
+  "music": "snow",
+  "desc": "Bora mbulon gjurmët, por jo kujtimet e dy motrave.",
+  "color": "#eef8ff"
+ },
+ {
+  "id": 7,
+  "name": "PYJET E LASHTA",
+  "theme": "ancient",
+  "music": "ancient",
+  "desc": "Pemë më të vjetra se mbretëritë. Rrënjët e tyre mbajnë sekretin e vulës.",
+  "color": "#d8ff8a"
+ },
+ {
+  "id": 8,
+  "name": "SHKRETËTIRA E HIRIT",
+  "theme": "desert",
+  "music": "desert",
+  "desc": "Rërë mbi qytete të harruara dhe thesare që presin dorën e guximshme.",
+  "color": "#ffe08a"
+ },
+ {
+  "id": 9,
+  "name": "TOKAT E STUHISË",
+  "theme": "storm",
+  "music": "storm",
+  "desc": "Ishuj që fluturojnë mes rrufeve. Çdo hap është një betejë me erën.",
+  "color": "#9fd8ff"
+ },
+ {
+  "id": 10,
+  "name": "KËSHTJELLA E KUÇEDRËS",
+  "theme": "castle",
+  "music": "castle",
+  "desc": "Zemra e errësirës. Këtu mbaron udhëtimi — ose fillon e vërteta.",
+  "color": "#ff8a6a"
+ }
+]
