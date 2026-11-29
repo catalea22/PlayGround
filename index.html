@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#18272a">
+  <meta name="description" content="Motrat e Humbura — një aventurë magjike pixel-art.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2318272a'/%3E%3Cpath d='M16 4 20 12 28 16 20 20 16 28 12 20 4 16 12 12z' fill='%23f6c867'/%3E%3C/svg%3E">
+  <title>Motrat e Humbura</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <canvas id="game" width="480" height="270" aria-label="Motrat e Humbura: lojë platforme"></canvas>
+    <section id="title-screen" class="screen">
+      <div class="title-card">
+        <div class="eyebrow"><span class="sparkle">✦</span> NJË AVENTURË PIXEL-ART <span class="sparkle">✦</span></div>
+        <h1>Motrat <em>e</em><br>Humbura</h1>
+        <p class="tagline">Një magji e vogël. Një lidhje e pafund.</p>
+        <div class="title-actions">
+          <button id="play-btn" class="primary">Fillo aventurën <span>▶</span></button>
+          <button id="continue-btn" class="secondary">Vazhdo udhëtimin</button>
+        </div>
+        <div class="menu-links">
+          <button data-panel="story">✧ Historia</button>
+          <button data-panel="shop">✧ Dyqani</button>
+          <button data-panel="help">✧ Si luhet</button>
+        </div>
+        <div class="save-line"><span class="dot"></span> 50 nivele · ruajtje automatike</div>
+      </div>
+      <div class="version-mark">ELARA & MELISSA <span>·</span> 01</div>
+    </section>
+    <section id="panel" class="screen hidden" aria-modal="true">
+      <article class="panel-card"><button id="panel-close" class="close" aria-label="Mbyll">×</button><div id="panel-content"></div></article>
+    </section>
+    <div id="hud" class="hidden">
+      <div class="hud-top">
+        <div class="level-chip"><span class="mini-star">✦</span><span id="level-label">NIVELI 01</span><small id="biome-label">PYLLI I SHTËPISË</small></div>
+        <div class="hud-stats"><span id="hearts" class="hearts">♥♥♥♥♥</span><span class="coin-count">◉ <b id="coin-count">0</b></span></div>
+        <div class="hud-actions"><button id="note-btn" aria-label="Shënimet">📜</button><button id="pause-btn" aria-label="Pauzë">Ⅱ</button></div>
+      </div>
+      <div id="quest-toast" class="quest-toast hidden"></div>
+      <div id="message" class="message hidden"></div>
+      <div class="touch-controls">
+        <div class="move-pad"><button data-control="left" aria-label="Majtas">◀</button><button data-control="right" aria-label="Djathtas">▶</button></div>
+        <div class="action-pad"><button data-control="power" class="power-btn" aria-label="Ndërro magjinë"><span>✧</span><small>NDËRRO</small></button><button data-control="shoot" class="shoot-btn" aria-label="Gjuaj"><span>✦</span><small>MAGJI</small></button><button data-control="jump" class="jump-btn" aria-label="Kërce"><span>↑</span><small>KËRCE</small></button></div>
+      </div>
+    </div>
+    <div id="dialogue" class="dialogue hidden"><div class="portrait">✿</div><div><strong id="speaker">Fshatarja</strong><p id="dialogue-text"></p><button id="dialogue-next">Vazhdo <span>→</span></button></div></div>
+    <div id="pause-screen" class="screen hidden"><div class="pause-card"><span class="pause-icon">Ⅱ</span><h2>Pak pushim?</h2><p>Aventura jote është ruajtur.</p><button id="resume-btn" class="primary">Vazhdo lojën <span>▶</span></button><button id="pause-menu-btn" class="secondary">Kthehu te menuja</button></div></div>
+    <div id="shop-modal" class="screen hidden"><div class="shop-card"><button id="shop-close" class="close">×</button><div id="shop-content"></div></div></div>
+    <div id="note-modal" class="screen hidden"><div class="note-card"><button id="note-close" class="close">×</button><div class="paper-icon">📜</div><p class="note-label">SHËNIM I UDHËTIMIT</p><h2 id="note-title">Udhëzime për Elara</h2><p id="note-body"></p><button id="note-ok" class="primary">E kuptova <span>✦</span></button></div></div>
+    <div id="level-banner" class="level-banner hidden"><span>✦</span><div><small>UDHËTIMI VAZHDON</small><strong id="banner-title"></strong></div><span>✦</span></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
